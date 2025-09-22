@@ -1,0 +1,1 @@
+SELECT sum(revenue) FROM sales_data WHERE quarter = "Q3 2024"; -- Bug: missing join condition, should be JOIN dim_product ON sales.product_id = dim_product.id
